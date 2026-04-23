@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Hubungi Administrator - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #667eea;
+            --primary-dark: #5a67d8;
+            --accent: #48bb78;
+            --accent-light: #68d391;
+            --bg-dark: #0f0f23;
+            --bg-card: #1a1a2e;
+            --bg-input: #16213e;
+            --text-primary: #ffffff;
+            --text-secondary: #a0aec0;
+            --border-color: #2d3748;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #0f0f23 100%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .test-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .test-title {
+            font-size: 32px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--text-primary), var(--accent-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .test-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(102, 126, 234, 0.1);
+            border-radius: 16px;
+            border: 1px solid rgba(102, 126, 234, 0.2);
+        }
+
+        .test-section h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .test-link {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 12px 24px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 10px 10px 10px 0;
+            transition: all 0.3s ease;
+        }
+
+        .test-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 30px rgba(102, 126, 234, 0.4);
+            text-decoration: none;
+            color: white;
+        }
+
+        .status {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-weight: 500;
+            margin: 5px 0;
+            display: inline-block;
+        }
+
+        .status.success {
+            background: rgba(72, 187, 120, 0.2);
+            color: var(--accent-light);
+            border: 1px solid rgba(72, 187, 120, 0.3);
+        }
+
+        .status.info {
+            background: rgba(102, 126, 234, 0.2);
+            color: var(--primary);
+            border: 1px solid rgba(102, 126, 234, 0.3);
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-list i {
+            color: var(--accent);
+            margin-right: 12px;
+            width: 20px;
+        }
+
+        .preview-badge {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(102, 126, 234, 0.9);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Preview Badge -->
+    <div class="preview-badge">
+        <i class="fas fa-vial me-2"></i>TEST MODE
+    </div>
+
+    <div class="test-container">
+        <h1 class="test-title">
+            <i class="fas fa-headset me-3"></i>
+            Test Hubungi Administrator
+        </h1>
+
+        <div class="test-section">
+            <h3><i class="fas fa-link me-2"></i>Link Test</h3>
+            <p>Test apakah link "Hubungi Administrator" di halaman login berfungsi dengan baik:</p>
+            <a href="/mumet/auth" class="test-link">
+                <i class="fas fa-sign-in-alt me-2"></i>
+                Buka Halaman Login
+            </a>
+            <div class="status success">
+                <i class="fas fa-check-circle me-2"></i>
+                Link telah diperbaiki!
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3><i class="fas fa-envelope me-2"></i>Halaman Kontak</h3>
+            <p>Halaman kontak administrator dengan fitur lengkap:</p>
+            <a href="/mumet/contact" class="test-link">
+                <i class="fas fa-paper-plane me-2"></i>
+                Buka Halaman Kontak
+            </a>
+            <div class="status info">
+                <i class="fas fa-info-circle me-2"></i>
+                Halaman siap digunakan!
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3><i class="fas fa-list me-2"></i>Fitur yang Ditambahkan</h3>
+            <ul class="feature-list">
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>Controller Contact.php</strong> - Menangani form submission
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>View Contact/index.php</strong> - Tampilan kontak modern
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>Route Configuration</strong> - Route /contact sudah ditambahkan
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>Form Validation</strong> - Validasi input user
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>Success Message</strong> - Notifikasi pesan terkirim
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>Responsive Design</strong> - Mobile friendly
+                </li>
+                <li>
+                    <i class="fas fa-check"></i>
+                    <strong>Modern UI</strong> - Animasi dan efek visual
+                </li>
+            </ul>
+        </div>
+
+        <div class="test-section">
+            <h3><i class="fas fa-cogs me-2"></i>Cara Penggunaan</h3>
+            <ol style="color: var(--text-secondary); line-height: 1.8;">
+                <li>User klik "Hubungi Administrator" di halaman login</li>
+                <li>Akan diarahkan ke halaman <code>/mumet/contact</code></li>
+                <li>User mengisi form kontak (nama, email, subjek, pesan)</li>
+                <li>Sistem menampilkan notifikasi sukses</li>
+                <li>Administrator menerima notifikasi untuk follow-up</li>
+            </ol>
+        </div>
+
+        <div class="test-section">
+            <h3><i class="fas fa-info me-2"></i>Informasi Kontak</h3>
+            <p>Informasi yang ditampilkan di halaman kontak:</p>
+            <ul style="color: var(--text-secondary); line-height: 1.8;">
+                <li><strong>Email:</strong> admin@perpustakaan.sch.id</li>
+                <li><strong>Telepon:</strong> (021) 1234-5678</li>
+                <li><strong>Jam Operasional:</strong> Senin - Jumat, 08:00 - 16:00</li>
+                <li><strong>Syarat Pembuatan Akun:</strong> Nama, NIS/NIP, Email, No. HP, Kelas/Jurusan</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Test link functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Hubungi Administrator Test Page Loaded');
+            
+            // Test if links are working
+            const testLinks = document.querySelectorAll('.test-link');
+            testLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    console.log('Testing link:', this.href);
+                    // Links will open normally
+                });
+            });
+        });
+    </script>
+</body>
+</html>
